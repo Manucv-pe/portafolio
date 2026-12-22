@@ -6,6 +6,8 @@
   <title>App para un evento empresarial · Manuel Cárdenas</title>
   <link rel="stylesheet" href="estilos.css">
   <link rel="stylesheet" href="efectos.css">
+  <link rel="stylesheet" href="portada.css">
+  <link rel="stylesheet" href="rediseno.css">
 </head>
 <body>
   <header class="barra">
@@ -18,13 +20,26 @@
       <h1>App para un evento empresarial</h1>
       <p class="bajada">Aplicación creada para acompañar un evento de negocios.</p>
     </section>
-
+    <section class="revelar t5"><div class="vitrina grande" aria-hidden="true">
+          <div class="dibujo evento">
+            <div class="pase"><span></span><b>EVENTO</b><i></i><i></i><em></em></div>
+            <u></u><u></u><u></u>
+          </div>
+          <small>Ilustración</small>
+        </div></section>
     <section>
-      <h2>Mi participación</h2>
-      <div class="rejilla">
-        <article class="revelar tarjeta"><h3>Desarrollo</h3><p>Desarrollé la aplicación del evento: ingreso a salas con QR, panel con sus cifras y preguntas.</p></article>
-      </div>
+      <h2>Qué hace la app</h2>
+      <div class="rejilla"><article class="revelar tarjeta funcion"><span aria-hidden="true">🎟️</span><h3>Ingreso a salas</h3><p>Lee el código QR de cada asistente al entrar.</p></article><article class="revelar tarjeta funcion"><span aria-hidden="true">📋</span><h3>Mis escaneos</h3><p>Lista de lo que cada persona fue registrando.</p></article><article class="revelar tarjeta funcion"><span aria-hidden="true">📊</span><h3>Panel del evento</h3><p>Cifras del evento en un solo lugar.</p></article><article class="revelar tarjeta funcion"><span aria-hidden="true">💬</span><h3>Preguntas</h3><p>Seguimiento de las preguntas de los asistentes.</p></article></div>
+      <ul class="etiquetas"><li>Flutter</li><li>BLoC</li><li>SQLite</li><li>Lectura de QR</li></ul>
       <p class="nota">Por confidencialidad no muestro pantallas, datos ni el nombre de la empresa.</p>
+    </section>
+    <section class="revelar">
+      <h2>Prueba el ingreso a una sala</h2>
+      <div class="prueba"><div class="lector"><p>Demostración inventada: cada toque simula leer un pase. Prueba a repetir uno.</p>
+        <button type="button" class="boton">Escanear pase</button>
+        <div class="resultado" role="status">Esperando un pase…</div>
+        <div>Ingresaron: <strong>0</strong></div></div>
+      </div>
     </section>
 
     <section class="otros">
@@ -33,7 +48,8 @@
     </section>
   </main>
   <footer>Manuel Cárdenas · Lima, Perú</footer>
-  <a class="flotante" href="https://wa.me/51970912036" aria-label="Escribir por WhatsApp">WhatsApp</a>
+  <a class="flotante" href="https://wa.me/51970912036" aria-label="Escribir por WhatsApp"><span class="ico wa" aria-hidden="true"></span></a>
   <script src="efectos.js"></script>
+  <script src="rediseno.js"></script>
 </body>
 </html>

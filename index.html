@@ -8,14 +8,15 @@
   <link rel="stylesheet" href="estilos.css">
   <link rel="stylesheet" href="efectos.css">
   <link rel="stylesheet" href="portada.css">
+  <link rel="stylesheet" href="rediseno.css">
 </head>
 <body>
   <header class="barra">
     <a class="marca" href="#inicio">Manuel Cárdenas</a>
     <nav>
-      <a href="#tecnologias">Tecnologías</a>
-      <a href="#trabajos">Trabajos</a>
-      <a href="#servicios">Servicios</a>
+      <a href="#experiencia">Experiencia</a>
+      <a href="#trabajos">Proyectos</a>
+      <a href="#sobre-mi">Sobre mí</a>
       <a href="#contacto">Contacto</a>
     </nav>
   </header>
@@ -24,41 +25,47 @@
     <section class="portada">
       <div class="luces" aria-hidden="true"><i></i><i></i></div>
       <div>
-      <p class="lugar">Lima, Perú</p>
-      <h1>Desarrollo <span class="giro">apps móviles</span><br>que ordenan el trabajo de tu negocio</h1>
-      <p class="bajada">Aplicaciones móviles en Flutter, sistemas web a medida y mejoras en sitios WordPress.</p>
-      <p class="acciones">
-        <a class="boton" href="https://wa.me/51970912036">Escríbeme por WhatsApp</a>
-        <a class="boton suave" href="#trabajos">Ver trabajos</a>
-      </p>
+      <div class="saludo"><span class="avatar" aria-hidden="true">MC</span><span class="estado">Haciendo proyectos propios</span></div>
+      <h1>Hola, soy <span class="degradado">Manuel</span></h1>
+      <p class="lema">Desarrollo <span class="giro">apps móviles</span><br>que ordenan el trabajo del día a día.</p>
+      <p class="bajada">Desarrollador de software en Lima, Perú. Flutter, .NET y SQL Server.</p>
+      <p class="pastillas"><a href="https://wa.me/51970912036"><span class="ico wa" aria-hidden="true"></span>WhatsApp</a><a href="mailto:manuelcardenas3103@gmail.com"><span class="ico correo" aria-hidden="true"></span>Correo</a><a href="https://www.linkedin.com/in/manuel-cardenas-valente-986169429/"><span class="ico in" aria-hidden="true"></span>LinkedIn</a><a href="https://github.com/Manucv-pe"><span class="ico gh" aria-hidden="true"></span>GitHub</a></p>
       </div>
-      <div class="arte" aria-hidden="true">
-        <div class="fono uno"><img src="img/midia.jpg" alt="" width="640" height="1240"></div>
-        <div class="fono dos"><img src="img/escaner.jpg" alt="" width="640" height="1240"></div>
+      <div class="arte tres-d" aria-hidden="true">
+        <div class="movil3d">
+          <i style="transform:translateZ(-9px)"></i><i style="transform:translateZ(-5px)"></i><i style="transform:translateZ(-1px)"></i>
+          <i style="transform:translateZ(3px)"></i><i style="transform:translateZ(7px)"></i>
+          <div class="cara frente"><img src="img/midia.jpg" alt="" width="640" height="1240"></div>
+          <div class="cara dorso">MC</div>
+        </div>
+        <p class="nombre-app">Mi día</p>
         <span class="flota f1"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/flutter/flutter-original.svg" alt="" width="40" height="40" loading="lazy"></span><span class="flota f2"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/react/react-original.svg" alt="" width="40" height="40" loading="lazy"></span><span class="flota f3"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/csharp/csharp-original.svg" alt="" width="40" height="40" loading="lazy"></span><span class="flota f4"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/postgresql/postgresql-original.svg" alt="" width="40" height="40" loading="lazy"></span>
       </div>
     </section>
 
-    <section id="tecnologias">
-      <h2>Con qué trabajo</h2>
-      <ul class="tecnologias">
-        <li class="revelar"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/flutter/flutter-original.svg" alt="" width="40" height="40" loading="lazy"><span>Flutter</span></li>
-        <li class="revelar"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/dart/dart-original.svg" alt="" width="40" height="40" loading="lazy"><span>Dart</span></li>
-        <li class="revelar"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/javascript/javascript-original.svg" alt="" width="40" height="40" loading="lazy"><span>JavaScript</span></li>
-        <li class="revelar"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/typescript/typescript-original.svg" alt="" width="40" height="40" loading="lazy"><span>TypeScript</span></li>
-        <li class="revelar"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/react/react-original.svg" alt="" width="40" height="40" loading="lazy"><span>React</span></li>
-        <li class="revelar"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/nextjs/nextjs-original.svg" alt="" width="40" height="40" loading="lazy"><span>Next.js</span></li>
-        <li class="revelar"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/csharp/csharp-original.svg" alt="" width="40" height="40" loading="lazy"><span>C#</span></li>
-        <li class="revelar"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/postgresql/postgresql-original.svg" alt="" width="40" height="40" loading="lazy"><span>PostgreSQL</span></li>
-        <li class="revelar"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/supabase/supabase-original.svg" alt="" width="40" height="40" loading="lazy"><span>Supabase</span></li>
-        <li class="revelar"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/android/android-original.svg" alt="" width="40" height="40" loading="lazy"><span>Android</span></li>
-        <li class="revelar"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/wordpress/wordpress-original.svg" alt="" width="40" height="40" loading="lazy"><span>WordPress</span></li>
-        <li class="revelar"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/git/git-original.svg" alt="" width="40" height="40" loading="lazy"><span>Git</span></li>
-      </ul>
+    <section id="experiencia">
+      <h2>Experiencia</h2>
+      <ol class="linea">
+        <li class="revelar tarjeta">
+          <p class="cuando">Abril 2024 – actualidad</p>
+          <h3>Desarrollador de software <span>· NatCodee</span></h3>
+          <ul class="puntos">
+            <li>Encargado de un CRM, en su versión web y móvil</li>
+            <li>App móvil para un evento anual de negocios</li>
+            <li>App móvil de envíos para una empresa de transporte</li>
+          </ul>
+          <ul class="etiquetas"><li>Flutter</li><li>C#</li><li>ASP.NET MVC</li><li>SQL Server</li></ul>
+        </li>
+        <li class="revelar tarjeta">
+          <p class="cuando">Formación</p>
+          <h3>Desarrollo de Software <span>· SENATI</span></h3>
+          <p>Estudios hasta el sexto ciclo (no concluidos).</p>
+        </li>
+      </ol>
     </section>
 
     <section id="trabajos">
-      <h2>Trabajos</h2>
+      <h2>Proyectos</h2>
       <article class="trabajo t1 revelar">
         <div class="vitrina" aria-hidden="true">
           <div class="fono "><img src="img/midia.jpg" alt="" width="640" height="1240" loading="lazy"></div>
@@ -74,7 +81,7 @@
             <li>Modo claro y oscuro</li>
           </ul>
           <ul class="etiquetas"><li>Next.js</li><li>Supabase</li><li>PostgreSQL</li></ul>
-          <a class="boton" href="mi-dia.html">Probar la app →</a>
+          <a class="boton" href="mi-dia.html">Ver demo →</a>
         </div>
       </article>
       <article class="trabajo t2 revelar">
@@ -92,7 +99,7 @@
             <li>Estados de cada envío, paso a paso</li>
           </ul>
           <ul class="etiquetas"><li>Flutter</li><li>Lectura de QR</li><li>Tiempo real</li></ul>
-          <a class="boton" href="encomiendas.html">Probar la demo →</a>
+          <a class="boton" href="encomiendas.html">Ver demo →</a>
         </div>
       </article>
       <article class="trabajo t3 ancha-img revelar">
@@ -109,7 +116,7 @@
             <li>Tiene versión de ventana y de consola</li>
           </ul>
           <ul class="etiquetas"><li>C#</li><li>WPF</li><li>PowerShell</li></ul>
-          <a class="boton" href="revisor.html">Probar el ejemplo →</a>
+          <a class="boton" href="revisor.html">Ver demo →</a>
         </div>
       </article>
       <article class="trabajo t4 revelar">
@@ -130,7 +137,7 @@
             <li>Web y app móvil</li>
             <li>Información de clientes en un solo lugar</li>
           </ul>
-          <a class="boton" href="crm.html">Ver el proyecto →</a>
+          <a class="boton" href="crm.html">Ver detalle →</a>
         </div>
       </article>
       <article class="trabajo t5 revelar">
@@ -150,7 +157,7 @@
             <li>Panel con las cifras del evento</li>
             <li>Preguntas de los asistentes</li>
           </ul>
-          <a class="boton" href="evento.html">Ver el proyecto →</a>
+          <a class="boton" href="evento.html">Ver detalle →</a>
         </div>
       </article>
       <article class="trabajo t6 revelar">
@@ -169,9 +176,36 @@
             <li>Cambios y correcciones</li>
             <li>Mantenimiento</li>
           </ul>
-          <a class="boton" href="wordpress.html">Ver el proyecto →</a>
+          <a class="boton" href="wordpress.html">Ver detalle →</a>
         </div>
       </article>
+    </section>
+
+    <section id="sobre-mi">
+      <h2>Sobre mí</h2>
+      <p class="bajada">Soy Manuel, desarrollador de software en Lima. En el trabajo hago aplicaciones para empresas; por mi cuenta
+      construyo herramientas para problemas que yo mismo tengo, como ordenar mis gastos o saber si una computadora tiene algo sin guardar.</p>
+      <p class="bajada">Me interesa que las cosas se entiendan a la primera y se usen con pocos toques. Sigo aprendiendo haciendo proyectos reales.</p>
+    </section>
+
+    <section id="tecnologias">
+      <h2>Con qué trabajo</h2>
+      <ul class="tecnologias">
+        <li class="revelar"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/flutter/flutter-original.svg" alt="" width="40" height="40" loading="lazy"><span>Flutter</span></li>
+        <li class="revelar"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/dart/dart-original.svg" alt="" width="40" height="40" loading="lazy"><span>Dart</span></li>
+        <li class="revelar"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/javascript/javascript-original.svg" alt="" width="40" height="40" loading="lazy"><span>JavaScript</span></li>
+        <li class="revelar"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/typescript/typescript-original.svg" alt="" width="40" height="40" loading="lazy"><span>TypeScript</span></li>
+        <li class="revelar"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/react/react-original.svg" alt="" width="40" height="40" loading="lazy"><span>React</span></li>
+        <li class="revelar"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/nextjs/nextjs-original.svg" alt="" width="40" height="40" loading="lazy"><span>Next.js</span></li>
+        <li class="revelar"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/csharp/csharp-original.svg" alt="" width="40" height="40" loading="lazy"><span>C#</span></li>
+        <li class="revelar"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/postgresql/postgresql-original.svg" alt="" width="40" height="40" loading="lazy"><span>PostgreSQL</span></li>
+        <li class="revelar"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/supabase/supabase-original.svg" alt="" width="40" height="40" loading="lazy"><span>Supabase</span></li>
+        <li class="revelar"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/android/android-original.svg" alt="" width="40" height="40" loading="lazy"><span>Android</span></li>
+        <li class="revelar"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/wordpress/wordpress-original.svg" alt="" width="40" height="40" loading="lazy"><span>WordPress</span></li>
+        <li class="revelar"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/git/git-original.svg" alt="" width="40" height="40" loading="lazy"><span>Git</span></li>
+        <li class="revelar"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/dot-net/dot-net-original.svg" alt="" width="40" height="40" loading="lazy"><span>.NET</span></li>
+        <li class="revelar"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/microsoftsqlserver/microsoftsqlserver-original.svg" alt="" width="40" height="40" loading="lazy"><span>SQL Server</span></li>
+      </ul>
     </section>
 
     <section id="servicios">
@@ -186,16 +220,14 @@
     <section id="contacto" class="contacto">
       <h2>Conversemos</h2>
       <p>Cuéntame qué necesitas y vemos cómo resolverlo.</p>
-      <p class="acciones">
-        <a class="boton" href="https://wa.me/51970912036">WhatsApp 970 912 036</a>
-        <a class="boton suave" href="mailto:manuelcardenas3103@gmail.com">manuelcardenas3103@gmail.com</a>
-      </p>
+      <p class="pastillas"><a href="https://wa.me/51970912036"><span class="ico wa" aria-hidden="true"></span>WhatsApp</a><a href="mailto:manuelcardenas3103@gmail.com"><span class="ico correo" aria-hidden="true"></span>Correo</a><a href="https://www.linkedin.com/in/manuel-cardenas-valente-986169429/"><span class="ico in" aria-hidden="true"></span>LinkedIn</a></p>
     </section>
   </main>
 
   <footer>Manuel Cárdenas · Lima, Perú</footer>
-  <a class="flotante" href="https://wa.me/51970912036" aria-label="Escribir por WhatsApp">WhatsApp</a>
+  <a class="flotante" href="https://wa.me/51970912036" aria-label="Escribir por WhatsApp"><span class="ico wa" aria-hidden="true"></span></a>
   <script src="portada.js"></script>
   <script src="efectos.js"></script>
+  <script src="rediseno.js"></script>
 </body>
 </html>

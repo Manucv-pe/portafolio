@@ -6,6 +6,8 @@
   <title>CRM para una empresa · Manuel Cárdenas</title>
   <link rel="stylesheet" href="estilos.css">
   <link rel="stylesheet" href="efectos.css">
+  <link rel="stylesheet" href="portada.css">
+  <link rel="stylesheet" href="rediseno.css">
 </head>
 <body>
   <header class="barra">
@@ -18,13 +20,30 @@
       <h1>CRM para una empresa</h1>
       <p class="bajada">Sistema para gestionar la relación de una empresa con sus clientes.</p>
     </section>
+    <section class="revelar t4"><div class="vitrina grande" aria-hidden="true">
+          <div class="dibujo tablero">
+            <div class="columna"><i></i><i></i><i></i></div>
+            <div class="columna"><i></i><i></i></div>
+            <div class="columna"><i></i></div>
+            <div class="barras"><b></b><b></b><b></b><b></b><b></b></div>
+          </div>
+          <small>Ilustración</small>
+        </div></section>
     <section>
-      <h2>Mi participación</h2>
-      <div class="rejilla">
-        <article class="revelar tarjeta"><h3>Encargado del sistema</h3><p>Trabajo en la web y en la app, sobre el framework de la empresa, y manejo sus tablas.</p></article>
-        <article class="revelar tarjeta"><h3>Para qué sirve</h3><p>Ordenar en un solo lugar la información y el seguimiento de los clientes.</p></article>
-      </div>
+      <h2>Qué hago en él</h2>
+      <div class="rejilla"><article class="revelar tarjeta funcion"><span aria-hidden="true">🖥️</span><h3>Web</h3><p>Estoy a cargo del sistema web, construido sobre el framework de la empresa.</p></article><article class="revelar tarjeta funcion"><span aria-hidden="true">📱</span><h3>App móvil</h3><p>También de su versión para el celular.</p></article><article class="revelar tarjeta funcion"><span aria-hidden="true">🗄️</span><h3>Base de datos</h3><p>Manejo sus tablas, consultas y procedimientos almacenados.</p></article></div>
+      <ul class="etiquetas"><li>C#</li><li>ASP.NET MVC</li><li>SQL Server</li><li>Flutter</li></ul>
       <p class="nota">Por confidencialidad no muestro pantallas, datos ni el nombre de la empresa.</p>
+    </section>
+    <section class="revelar">
+      <h2>Juega con un embudo de clientes</h2>
+      <div class="prueba"><p>Toca un cliente para pasarlo a la siguiente etapa. Es una demostración inventada, no el sistema real.</p>
+        <div class="embudo">
+          <div><h4>Nuevo</h4><button type="button">Cliente A</button><button type="button">Cliente B</button></div>
+          <div><h4>En conversación</h4><button type="button">Cliente C</button></div>
+          <div><h4>Cerrado</h4></div>
+        </div>
+      </div>
     </section>
 
     <section class="otros">
@@ -33,7 +52,8 @@
     </section>
   </main>
   <footer>Manuel Cárdenas · Lima, Perú</footer>
-  <a class="flotante" href="https://wa.me/51970912036" aria-label="Escribir por WhatsApp">WhatsApp</a>
+  <a class="flotante" href="https://wa.me/51970912036" aria-label="Escribir por WhatsApp"><span class="ico wa" aria-hidden="true"></span></a>
   <script src="efectos.js"></script>
+  <script src="rediseno.js"></script>
 </body>
 </html>
