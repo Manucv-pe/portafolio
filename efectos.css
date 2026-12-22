@@ -1,0 +1,36 @@
+/* Menú, portada, tecnologías y animaciones */
+.barra { background: color-mix(in srgb, var(--fondo) 80%, transparent); backdrop-filter: blur(10px); }
+nav { flex-wrap: wrap; gap: 6px; }
+nav a { padding: 4px 12px; border-radius: 99px; transition: background .2s, color .2s; }
+nav a:hover, nav a.activo { background: var(--acento); color: var(--sobre-acento); }
+.avance { position: fixed; top: 0; left: 0; z-index: 3; height: 3px; width: 100%; background: var(--acento); transform-origin: left; transform: scaleX(0); }
+.portada { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 32px; }
+.portada > div:first-child { flex: 1 1 420px; }
+.arte { position: relative; width: min(300px, 100%); margin-inline: auto; }
+.arte svg { display: block; width: 100%; }
+.marco { fill: #05070a; }
+.pantalla { fill: var(--tarjeta); }
+.acento { fill: var(--acento); }
+.bloque { fill: var(--borde); animation: pulso 3s ease-in-out infinite; }
+.b2 { animation-delay: .4s; } .b3 { animation-delay: .8s; } .b4 { animation-delay: 1.2s; }
+.flota { position: absolute; padding: 10px; border-radius: 16px; background: #fff; box-shadow: 0 8px 24px #0005; line-height: 0; animation: flotar 5s ease-in-out infinite; }
+.f1 { top: 8%; left: 0; } .f2 { top: 26%; right: 0; animation-delay: 1s; }
+.f3 { bottom: 26%; left: 0; animation-delay: 2s; } .f4 { bottom: 6%; right: 2%; animation-delay: 3s; }
+.tecnologias { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 12px; margin: 0; padding: 0; list-style: none; }
+.tecnologias li { display: flex; flex-direction: column; align-items: center; gap: 8px; padding: 18px 8px; background: var(--tarjeta); border: 1px solid var(--borde); border-radius: 14px; font-size: 14px; }
+.tecnologias img { padding: 4px; border-radius: 8px; background: #fff; }
+.portada-trabajo { display: grid; place-items: center; height: 130px; margin-bottom: 14px; border-radius: 10px; font-size: 60px; }
+.p1 { background: linear-gradient(135deg, #0f766e, #2dd4bf); }
+.p2 { background: linear-gradient(135deg, #c2410c, #fb923c); }
+.p3 { background: linear-gradient(135deg, #1d4ed8, #60a5fa); }
+.p4 { background: linear-gradient(135deg, #7e22ce, #c084fc); }
+.p5 { background: linear-gradient(135deg, #334155, #94a3b8); }
+.tarjeta, .tecnologias li { transition: transform .25s, border-color .25s; }
+.tarjeta:hover, .tecnologias li:hover { transform: translateY(-4px); border-color: var(--acento); }
+.nota { color: var(--tenue); font-size: 13px; text-align: center; }
+/* Solo se ocultan cuando efectos.js ya puede mostrarlos. */
+.animar .revelar { opacity: 0; translate: 0 32px; transition: opacity .6s, translate .6s, transform .25s; }
+.animar .revelar.visto { opacity: 1; translate: 0 0; }
+@keyframes flotar { 50% { transform: translateY(-12px); } }
+@keyframes pulso { 50% { opacity: .5; } }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } html { scroll-behavior: auto; } }

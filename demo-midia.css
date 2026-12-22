@@ -1,0 +1,44 @@
+/* Colores de Mi día (estilo «Calma») */
+.midia {
+  --bg: #111317; --sup: #16191e; --ink: #eceef2; --muted: #9097a4; --linea: #2a2e36;
+  --brand: #7c95f5; --brand-soft: #1f2747; --gasto: #f2899a; --ingreso: #5fd39a;
+  position: relative; display: flex; flex-direction: column; height: 100%;
+  background: var(--bg); color: var(--ink); color-scheme: dark; font-size: 14px;
+}
+.midia[data-tema="claro"] {
+  --bg: #f7f8fa; --sup: #fff; --ink: #16181d; --muted: #5d6370; --linea: #e2e4ea;
+  --brand: #3b5bdb; --brand-soft: #e8edff; --gasto: #c0344f; --ingreso: #0b7a55; color-scheme: light;
+}
+.midia button { border: 0; background: none; color: inherit; font: inherit; cursor: pointer; }
+.midia small { color: var(--muted); }
+.md-barra { display: flex; align-items: center; justify-content: space-between; padding: 10px 12px; border-bottom: 1px solid var(--linea); }
+.md-barra strong { font-size: 18px; }
+.midia .md-icono { width: 36px; height: 36px; font-size: 18px; }
+.md-cuerpo { flex: 1; min-height: 0; overflow-y: auto; padding: 12px; }
+.md-cuerpo.jarvis { display: flex; flex-direction: column; gap: 8px; }
+.md-tarjeta { margin-bottom: 12px; padding: 14px; border-radius: 14px; background: var(--sup); border: 1px solid var(--linea); }
+.md-titulo { display: block; margin-bottom: 6px; font-weight: 700; letter-spacing: .05em; }
+.md-cifra { margin: 0; font-size: 32px; font-weight: 700; }
+.md-tarjeta p { margin-block: 4px; }
+.md-fila { display: flex; justify-content: space-between; gap: 8px; padding: 7px 0; border-bottom: 1px solid var(--linea); }
+.md-fila b { white-space: nowrap; }
+.md-fila.gasto b { color: var(--gasto); }
+.md-fila.ingreso b { color: var(--ingreso); }
+.midia .md-tarea { display: flex; justify-content: space-between; gap: 8px; width: 100%; padding: 9px 0; text-align: left; white-space: pre-wrap; }
+.midia .md-tarea.hecha { color: var(--muted); text-decoration: line-through; }
+.md-chat { flex: 1; min-height: 0; overflow-y: auto; display: flex; flex-direction: column; gap: 8px; }
+.md-globo { max-width: 85%; margin: 0; padding: 9px 12px; border-radius: 14px; background: var(--sup); border: 1px solid var(--linea); }
+.md-globo.yo { align-self: flex-end; background: var(--brand-soft); }
+.md-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.midia .md-chips button { padding: 6px 10px; border: 1px solid var(--brand); border-radius: 99px; color: var(--brand); font-size: 12px; }
+.md-escribir { display: flex; gap: 6px; }
+.md-escribir input { flex: 1; min-width: 0; padding: 10px 14px; border: 1px solid var(--linea); border-radius: 99px; background: var(--sup); color: var(--ink); font: inherit; }
+.midia .md-escribir button { width: 42px; border-radius: 50%; background: var(--brand); color: #fff; }
+.md-abajo.md-abajo { display: flex; flex-wrap: nowrap; gap: 0; border-top: 1px solid var(--linea); background: var(--sup); }
+.midia .md-abajo button { display: flex; flex: 1; flex-direction: column; align-items: center; padding: 8px 0; border-radius: 0; }
+.midia .md-abajo button.activo, .midia .md-abajo button.activo small { color: var(--brand); background: var(--brand-soft); }
+.md-fondo { position: absolute; inset: 0; background: #0009; }
+.md-panel { display: flex; flex-direction: column; width: 72%; height: 100%; padding: 14px 8px; overflow-y: auto; background: var(--sup); }
+.md-panel b { padding: 6px 10px 12px; font-size: 20px; }
+.midia .md-panel button { padding: 11px 10px; border-radius: 10px; text-align: left; white-space: pre; }
+.midia .md-panel button.activo { background: var(--brand-soft); color: var(--brand); }

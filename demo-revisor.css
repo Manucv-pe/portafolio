@@ -1,0 +1,19 @@
+/* Ventana de ejemplo del Revisor */
+.revisor { padding: 18px; border: 1px solid var(--borde); border-radius: 14px; background: var(--tarjeta); text-align: left; }
+.rv-cabecera { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+.rv-cabecera strong { margin-right: auto; font-size: 20px; }
+.revisor button { padding: 7px 14px; border: 1px solid var(--borde); border-radius: 8px; background: var(--fondo); color: inherit; font: inherit; cursor: pointer; }
+.rv-aviso { color: var(--tenue); }
+.rv-resumen, .rv-rejilla { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; }
+.rv-rejilla { grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); }
+.rv-cifra, .rv-item { display: flex; flex-direction: column; gap: 2px; padding: 12px; border: 1px solid var(--borde); border-radius: 10px; background: var(--fondo); }
+.rv-cifra b { font-size: 30px; }
+.rv-item { border-left: 4px solid; }
+.revisor .riesgo b, .revisor .riesgo small { color: light-dark(#c42b1c, #ff99a4); }
+.revisor .pendiente b, .revisor .pendiente small { color: light-dark(#9d5d00, #fce100); }
+.revisor .bien b, .revisor .bien small { color: light-dark(#0f7b0f, #6ccb5f); }
+.rv-item > b { color: var(--texto) !important; }
+.rv-item.riesgo { border-left-color: #e5534b; }
+.rv-item.pendiente { border-left-color: #d9a400; }
+.rv-item.bien { border-left-color: #3fa93f; }
+.rv-resumen { grid-template-columns: repeat(3, 1fr); }
