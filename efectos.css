@@ -34,3 +34,5 @@ nav a:hover, nav a.activo { background: var(--acento); color: var(--sobre-acento
 @keyframes flotar { 50% { transform: translateY(-12px); } }
 @keyframes pulso { 50% { opacity: .5; } }
 @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } html { scroll-behavior: auto; } }
+/* El menú ocupa todo el ancho: antes se veía el contenido pasar por los costados. */
+.barra { width: 100%; padding-inline: max(16px, (100% - 1040px) / 2); background: color-mix(in srgb, var(--fondo) 94%, transparent); }

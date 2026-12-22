@@ -7,6 +7,7 @@
   <meta name="description" content="Apps en Flutter, sistemas web a medida y mejoras en WordPress. Lima, Perú.">
   <link rel="stylesheet" href="estilos.css">
   <link rel="stylesheet" href="efectos.css">
+  <link rel="stylesheet" href="portada.css">
 </head>
 <body>
   <header class="barra">
@@ -21,9 +22,10 @@
 
   <main id="inicio">
     <section class="portada">
+      <div class="luces" aria-hidden="true"><i></i><i></i></div>
       <div>
       <p class="lugar">Lima, Perú</p>
-      <h1>Desarrollo apps y sistemas que ordenan el trabajo de tu negocio</h1>
+      <h1>Desarrollo <span class="giro">apps móviles</span><br>que ordenan el trabajo de tu negocio</h1>
       <p class="bajada">Aplicaciones móviles en Flutter, sistemas web a medida y mejoras en sitios WordPress.</p>
       <p class="acciones">
         <a class="boton" href="https://wa.me/51970912036">Escríbeme por WhatsApp</a>
@@ -31,16 +33,8 @@
       </p>
       </div>
       <div class="arte" aria-hidden="true">
-        <svg viewBox="0 0 220 320" role="presentation">
-          <rect class="marco" x="30" y="10" width="160" height="300" rx="28"/>
-          <rect class="pantalla" x="40" y="22" width="140" height="276" rx="20"/>
-          <rect class="acento" x="40" y="22" width="140" height="46" rx="20"/>
-          <rect class="bloque b1" x="52" y="82" width="116" height="52" rx="10"/>
-          <rect class="bloque b2" x="52" y="144" width="54" height="54" rx="10"/>
-          <rect class="bloque b3" x="114" y="144" width="54" height="54" rx="10"/>
-          <rect class="bloque b4" x="52" y="208" width="116" height="30" rx="10"/>
-          <rect class="acento" x="52" y="252" width="116" height="30" rx="15"/>
-        </svg>
+        <div class="fono uno"><img src="img/midia.jpg" alt="" width="640" height="1240"></div>
+        <div class="fono dos"><img src="img/escaner.jpg" alt="" width="640" height="1240"></div>
         <span class="flota f1"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/flutter/flutter-original.svg" alt="" width="40" height="40" loading="lazy"></span><span class="flota f2"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/react/react-original.svg" alt="" width="40" height="40" loading="lazy"></span><span class="flota f3"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/csharp/csharp-original.svg" alt="" width="40" height="40" loading="lazy"></span><span class="flota f4"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/postgresql/postgresql-original.svg" alt="" width="40" height="40" loading="lazy"></span>
       </div>
     </section>
@@ -65,63 +59,125 @@
 
     <section id="trabajos">
       <h2>Trabajos</h2>
-      <div class="rejilla">
-        <article class="revelar tarjeta destacada">
-          <div class="portada-trabajo p1" aria-hidden="true">📅</div>
-          <p class="tipo">Proyecto propio · Web</p>
+      <article class="trabajo t1 revelar">
+        <div class="vitrina" aria-hidden="true">
+          <div class="fono "><img src="img/midia.jpg" alt="" width="640" height="1240" loading="lazy"></div>
+        </div>
+        <div class="detalle">
+          <p class="tipo">Proyecto propio · Web, Windows y Android</p>
           <h3>Mi día</h3>
-          <p>Aplicación para organizar el día: dinero, agenda, rutina, lectura y notas, con un asistente
-            que registra lo que le dictas. Funciona en el navegador, en Windows y en Android.</p>
+          <p>Mi aplicación para organizar el día en un solo lugar. En vez de llenar formularios, le dices a Jarvis, el asistente, qué gastaste o qué quieres recordar, y queda registrado.</p>
+          <ul class="puntos">
+            <li>Dinero: cuentas, gastos, cuotas y pagos pendientes</li>
+            <li>Agenda, pendientes y rutina diaria</li>
+            <li>Lectura y notas</li>
+            <li>Modo claro y oscuro</li>
+          </ul>
           <ul class="etiquetas"><li>Next.js</li><li>Supabase</li><li>PostgreSQL</li></ul>
-          <a class="ver" href="mi-dia.html">Probar la app →</a>
-        </article>
-        <article class="revelar tarjeta">
-          <div class="portada-trabajo p1" aria-hidden="true">🩺</div>
-          <p class="tipo">Proyecto propio · Windows</p>
-          <h3>Revisor de equipos</h3>
-          <p>Herramienta que avisa qué falta guardar, subir o respaldar en una computadora.</p>
-          <ul class="etiquetas"><li>C#</li><li>WPF</li><li>PowerShell</li></ul>
-          <a class="ver" href="revisor.html">Probar el ejemplo →</a>
-        </article>
-        <article class="revelar tarjeta">
-          <div class="portada-trabajo p2" aria-hidden="true">📦</div>
+          <a class="boton" href="mi-dia.html">Probar la app →</a>
+        </div>
+      </article>
+      <article class="trabajo t2 revelar">
+        <div class="vitrina" aria-hidden="true">
+          <div class="fono atras"><img src="img/encargo.jpg" alt="" width="640" height="1240" loading="lazy"></div>
+          <div class="fono delante"><img src="img/escaner.jpg" alt="" width="640" height="1240" loading="lazy"></div>
+        </div>
+        <div class="detalle">
           <p class="tipo">App móvil</p>
           <h3>App de envíos para una empresa de transporte</h3>
-          <p>Fui el desarrollador principal de una app para seguir paquetes con códigos QR, desde que se reciben
-            hasta que se entregan. Conté con apoyo del equipo en los esquemas y el negocio.</p>
+          <p>Fui el desarrollador principal de una app para seguir cada paquete con códigos QR, desde que se recibe hasta que se entrega, con apoyo del equipo en los esquemas y el negocio. La demo es «Encargo», un diseño propio.</p>
+          <ul class="puntos">
+            <li>Lectura de QR con la cámara</li>
+            <li>Perfiles distintos según el trabajo de cada persona</li>
+            <li>Estados de cada envío, paso a paso</li>
+          </ul>
           <ul class="etiquetas"><li>Flutter</li><li>Lectura de QR</li><li>Tiempo real</li></ul>
-          <a class="ver" href="encomiendas.html">Probar una demo propia →</a>
-        </article>
-        <article class="revelar tarjeta">
-          <div class="portada-trabajo p3" aria-hidden="true">📊</div>
+          <a class="boton" href="encomiendas.html">Probar la demo →</a>
+        </div>
+      </article>
+      <article class="trabajo t3 ancha-img revelar">
+        <div class="vitrina" aria-hidden="true">
+          <div class="ventana"><u></u><u></u><u></u><img src="img/revisor.jpg" alt="" width="1280" height="960" loading="lazy"></div>
+        </div>
+        <div class="detalle">
+          <p class="tipo">Proyecto propio · Windows</p>
+          <h3>Revisor de equipos</h3>
+          <p>Una herramienta que hice para no perder trabajo: revisa la computadora y dice qué falta guardar, subir o respaldar.</p>
+          <ul class="puntos">
+            <li>Avisa lo que está en riesgo primero</li>
+            <li>Solo lee: no cambia ningún archivo</li>
+            <li>Tiene versión de ventana y de consola</li>
+          </ul>
+          <ul class="etiquetas"><li>C#</li><li>WPF</li><li>PowerShell</li></ul>
+          <a class="boton" href="revisor.html">Probar el ejemplo →</a>
+        </div>
+      </article>
+      <article class="trabajo t4 revelar">
+        <div class="vitrina" aria-hidden="true">
+          <div class="dibujo tablero">
+            <div class="columna"><i></i><i></i><i></i></div>
+            <div class="columna"><i></i><i></i></div>
+            <div class="columna"><i></i></div>
+            <div class="barras"><b></b><b></b><b></b><b></b><b></b></div>
+          </div>
+          <small>Ilustración</small>
+        </div>
+        <div class="detalle">
           <p class="tipo">Sistema interno</p>
           <h3>CRM para una empresa</h3>
-          <p>Desarrollé el sistema completo para gestionar la relación con sus clientes.</p>
-          <a class="ver" href="crm.html">Ver el proyecto →</a>
-        </article>
-        <article class="revelar tarjeta">
-          <div class="portada-trabajo p4" aria-hidden="true">🎪</div>
+          <p>Desarrollé el sistema completo con el que la empresa gestiona la relación con sus clientes.</p>
+          <ul class="puntos">
+            <li>Desarrollo de principio a fin</li>
+            <li>Información de clientes en un solo lugar</li>
+          </ul>
+          <a class="boton" href="crm.html">Ver el proyecto →</a>
+        </div>
+      </article>
+      <article class="trabajo t5 revelar">
+        <div class="vitrina" aria-hidden="true">
+          <div class="dibujo evento">
+            <div class="pase"><span></span><b>EVENTO</b><i></i><i></i><em></em></div>
+            <u></u><u></u><u></u>
+          </div>
+          <small>Ilustración</small>
+        </div>
+        <div class="detalle">
           <p class="tipo">App móvil</p>
           <h3>App para un evento empresarial</h3>
           <p>Aplicación creada para acompañar un evento de negocios.</p>
-          <a class="ver" href="evento.html">Ver el proyecto →</a>
-        </article>
-        <article class="revelar tarjeta">
-          <div class="portada-trabajo p5" aria-hidden="true">🌐</div>
+          <ul class="puntos">
+            <li>Pensada para usarse desde el celular</li>
+          </ul>
+          <a class="boton" href="evento.html">Ver el proyecto →</a>
+        </div>
+      </article>
+      <article class="trabajo t6 revelar">
+        <div class="vitrina" aria-hidden="true">
+          <div class="dibujo web">
+            <div class="puntitos"><u></u><u></u><u></u></div>
+            <i class="cabeza"></i><i></i><i></i><i></i><i class="pie"></i>
+          </div>
+          <small>Ilustración</small>
+        </div>
+        <div class="detalle">
           <p class="tipo">WordPress</p>
           <h3>Mejoras en sitios web</h3>
-          <p>Ajustes y mejoras en webs que ya estaban en funcionamiento.</p>
-          <a class="ver" href="wordpress.html">Ver el proyecto →</a>
-        </article>
-      </div>
+          <p>Ajustes y mejoras en webs que ya estaban funcionando, sin rehacerlas desde cero.</p>
+          <ul class="puntos">
+            <li>Cambios y correcciones</li>
+            <li>Mantenimiento</li>
+          </ul>
+          <a class="boton" href="wordpress.html">Ver el proyecto →</a>
+        </div>
+      </article>
     </section>
 
     <section id="servicios">
       <h2>Servicios</h2>
       <div class="rejilla">
-        <article class="revelar tarjeta"><h3>Apps móviles</h3><p>Desde la idea hasta la app instalada en el celular.</p></article>
-        <article class="revelar tarjeta"><h3>Sistemas a medida</h3><p>Para dejar las hojas sueltas: clientes, ventas y reportes.</p></article>
-        <article class="revelar tarjeta"><h3>WordPress</h3><p>Cambios, correcciones y mantenimiento de tu web.</p></article>
+        <article class="revelar tarjeta servicio"><span aria-hidden="true">📱</span><h3>Apps móviles</h3><p>Desde la idea hasta la app instalada en el celular.</p><ul class="puntos"><li>Android con Flutter</li><li>Lectura de QR y cámara</li></ul></article>
+        <article class="revelar tarjeta servicio"><span aria-hidden="true">🖥️</span><h3>Sistemas a medida</h3><p>Para dejar las hojas sueltas y tener todo ordenado.</p><ul class="puntos"><li>Clientes, ventas y reportes</li><li>Funcionan en el navegador</li></ul></article>
+        <article class="revelar tarjeta servicio"><span aria-hidden="true">🌐</span><h3>WordPress</h3><p>Para que tu web siga al día.</p><ul class="puntos"><li>Cambios y correcciones</li><li>Mantenimiento</li></ul></article>
       </div>
     </section>
 
@@ -137,6 +193,7 @@
 
   <footer>Manuel Cárdenas · Lima, Perú</footer>
   <a class="flotante" href="https://wa.me/51970912036" aria-label="Escribir por WhatsApp">WhatsApp</a>
+  <script src="portada.js"></script>
   <script src="efectos.js"></script>
 </body>
 </html>
