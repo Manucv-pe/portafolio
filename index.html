@@ -3,8 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Manuel Cárdenas · Desarrollador de apps y sistemas en Lima</title>
+  <title>Manuel · Desarrollador de apps y sistemas en Lima</title>
   <meta name="description" content="Apps en Flutter, sistemas web a medida y mejoras en WordPress. Lima, Perú.">
+  <script src="tema.js"></script>
   <link rel="stylesheet" href="estilos.css">
   <link rel="stylesheet" href="efectos.css">
   <link rel="stylesheet" href="portada.css">
@@ -12,7 +13,7 @@
 </head>
 <body>
   <header class="barra">
-    <a class="marca" href="#inicio">Manuel Cárdenas</a>
+    <a class="marca" href="#inicio">Manuel</a>
     <nav>
       <a href="#experiencia">Experiencia</a>
       <a href="#trabajos">Proyectos</a>
@@ -25,18 +26,18 @@
     <section class="portada">
       <div class="luces" aria-hidden="true"><i></i><i></i></div>
       <div>
-      <div class="saludo"><span class="avatar" aria-hidden="true">MC</span><span class="estado">Haciendo proyectos propios</span></div>
+      <div class="saludo"><span class="avatar" aria-hidden="true">M</span><a class="estado" href="https://www.linkedin.com/in/manuel-cardenas-valente-986169429/">Disponible para trabajar</a></div>
       <h1>Hola, soy <span class="degradado">Manuel</span></h1>
       <p class="lema">Desarrollo <span class="giro">apps móviles</span><br>que ordenan el trabajo del día a día.</p>
-      <p class="bajada">Desarrollador de software en Lima, Perú. Flutter, .NET y SQL Server.</p>
-      <p class="pastillas"><a href="https://wa.me/51970912036"><span class="ico wa" aria-hidden="true"></span>WhatsApp</a><a href="mailto:manuelcardenas3103@gmail.com"><span class="ico correo" aria-hidden="true"></span>Correo</a><a href="https://www.linkedin.com/in/manuel-cardenas-valente-986169429/"><span class="ico in" aria-hidden="true"></span>LinkedIn</a><a href="https://github.com/Manucv-pe"><span class="ico gh" aria-hidden="true"></span>GitHub</a></p>
+      <p class="bajada">Más de 2 años de experiencia como <strong>desarrollador de software</strong> en Lima, Perú. Aplicaciones web y móviles con Flutter, .NET y SQL Server.</p>
+      <p class="pastillas"><a href="mailto:manuelcardenas3103@gmail.com"><span class="ico correo" aria-hidden="true"></span>Contáctame</a><a href="https://www.linkedin.com/in/manuel-cardenas-valente-986169429/"><span class="ico in" aria-hidden="true"></span>LinkedIn</a><a href="https://github.com/Manucv-pe"><span class="ico gh" aria-hidden="true"></span>GitHub</a></p>
       </div>
       <div class="arte tres-d" aria-hidden="true">
         <div class="movil3d">
           <i style="transform:translateZ(-9px)"></i><i style="transform:translateZ(-5px)"></i><i style="transform:translateZ(-1px)"></i>
           <i style="transform:translateZ(3px)"></i><i style="transform:translateZ(7px)"></i>
           <div class="cara frente"><img src="img/midia.jpg" alt="" width="640" height="1240"></div>
-          <div class="cara dorso">MC</div>
+          <div class="cara dorso">M</div>
         </div>
         <p class="nombre-app">Mi día</p>
         <span class="flota f1"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/flutter/flutter-original.svg" alt="" width="40" height="40" loading="lazy"></span><span class="flota f2"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/react/react-original.svg" alt="" width="40" height="40" loading="lazy"></span><span class="flota f3"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/csharp/csharp-original.svg" alt="" width="40" height="40" loading="lazy"></span><span class="flota f4"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/postgresql/postgresql-original.svg" alt="" width="40" height="40" loading="lazy"></span>
@@ -46,20 +47,30 @@
     <section id="experiencia">
       <h2>Experiencia</h2>
       <ol class="linea">
-        <li class="revelar tarjeta">
-          <p class="cuando">Abril 2024 – actualidad</p>
-          <h3>Desarrollador de software <span>· NatCodee</span></h3>
+        <li class="revelar">
+          <div>
+            <h3>Desarrollador de software</h3>
+            <p class="lugar-trabajo">NatCodee</p>
+            <p class="cuando">Abril 2024 – actualidad</p>
+          </div>
+          <div>
           <ul class="puntos">
             <li>Encargado de un CRM, en su versión web y móvil</li>
             <li>App móvil para un evento anual de negocios</li>
             <li>App móvil de envíos para una empresa de transporte</li>
           </ul>
           <ul class="etiquetas"><li>Flutter</li><li>C#</li><li>ASP.NET MVC</li><li>SQL Server</li></ul>
+          </div>
         </li>
-        <li class="revelar tarjeta">
-          <p class="cuando">Formación</p>
-          <h3>Desarrollo de Software <span>· SENATI</span></h3>
+        <li class="revelar">
+          <div>
+            <h3>Desarrollo de Software</h3>
+            <p class="lugar-trabajo">SENATI</p>
+            <p class="cuando">Formación</p>
+          </div>
+          <div>
           <p>Estudios hasta el sexto ciclo (no concluidos).</p>
+          </div>
         </li>
       </ol>
     </section>
@@ -182,10 +193,18 @@
     </section>
 
     <section id="sobre-mi">
+      <div>
       <h2>Sobre mí</h2>
       <p class="bajada">Soy Manuel, desarrollador de software en Lima. En el trabajo hago aplicaciones para empresas; por mi cuenta
       construyo herramientas para problemas que yo mismo tengo, como ordenar mis gastos o saber si una computadora tiene algo sin guardar.</p>
       <p class="bajada">Me interesa que las cosas se entiendan a la primera y se usen con pocos toques. Sigo aprendiendo haciendo proyectos reales.</p>
+      </div>
+      <div class="carrusel">
+        <div class="fotos">
+          <figure><img src="img/foto-expogestion.jpg" alt="Manuel en la sala de Expogestión" width="1000" height="1000" loading="lazy"><figcaption>En Expogestión</figcaption></figure>
+          <figure><img src="img/foto-reunion.jpg" alt="Manuel probando una app en una reunión de trabajo" width="640" height="590" loading="lazy"><figcaption>Trabajando con el equipo</figcaption></figure>
+        </div>
+      </div>
     </section>
 
     <section id="tecnologias">
@@ -220,12 +239,11 @@
     <section id="contacto" class="contacto">
       <h2>Conversemos</h2>
       <p>Cuéntame qué necesitas y vemos cómo resolverlo.</p>
-      <p class="pastillas"><a href="https://wa.me/51970912036"><span class="ico wa" aria-hidden="true"></span>WhatsApp</a><a href="mailto:manuelcardenas3103@gmail.com"><span class="ico correo" aria-hidden="true"></span>Correo</a><a href="https://www.linkedin.com/in/manuel-cardenas-valente-986169429/"><span class="ico in" aria-hidden="true"></span>LinkedIn</a></p>
+      <p class="pastillas"><a href="mailto:manuelcardenas3103@gmail.com"><span class="ico correo" aria-hidden="true"></span>Contáctame</a><a href="https://www.linkedin.com/in/manuel-cardenas-valente-986169429/"><span class="ico in" aria-hidden="true"></span>LinkedIn</a></p>
     </section>
   </main>
 
-  <footer>Manuel Cárdenas · Lima, Perú</footer>
-  <a class="flotante" href="https://wa.me/51970912036" aria-label="Escribir por WhatsApp"><span class="ico wa" aria-hidden="true"></span></a>
+  <footer><span>© 2026 Manuel · Lima, Perú</span><span class="enlaces"><a href="mailto:manuelcardenas3103@gmail.com">Correo</a><a href="https://www.linkedin.com/in/manuel-cardenas-valente-986169429/">LinkedIn</a><a href="https://github.com/Manucv-pe">GitHub</a></span></footer>
   <script src="portada.js"></script>
   <script src="efectos.js"></script>
   <script src="rediseno.js"></script>

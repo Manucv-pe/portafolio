@@ -61,4 +61,26 @@
   if (corte) corte.addEventListener('input', () => {
     document.querySelector('.comparar').style.setProperty('--corte', `${corte.value}%`);
   });
+
+  // Carrusel de fotos: se desliza con el dedo, con los puntos o solo cada 4 segundos.
+  const fotos = document.querySelector('.carrusel .fotos');
+  if (fotos) {
+    const puntos = Object.assign(document.createElement('div'), { className: 'puntos-foto' });
+    const actual = () => Math.round(fotos.scrollLeft / fotos.clientWidth);
+    const ir = (n) => fotos.scrollTo({ left: n * fotos.clientWidth });
+    const botones = [...fotos.children].map((_, n) => {
+      const b = Object.assign(document.createElement('button'), { type: 'button', ariaLabel: `Foto ${n + 1}` });
+      b.addEventListener('click', () => ir(n));
+      puntos.append(b);
+      return b;
+    });
+    const marcar = () => botones.forEach((b, n) => b.setAttribute('aria-current', n === actual()));
+    fotos.after(puntos);
+    fotos.addEventListener('scroll', marcar, { passive: true });
+    marcar();
+    if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      fotos.style.scrollBehavior = 'smooth';
+      setInterval(() => { if (!document.hidden && !fotos.parentElement.matches(':hover')) ir((actual() + 1) % botones.length); }, 4000);
+    }
+  }
 })();

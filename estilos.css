@@ -18,17 +18,32 @@ body {
   overflow-wrap: anywhere;
 }
 a { color: inherit; }
-main, .barra, footer { width: min(1040px, 100% - 32px); margin-inline: auto; }
+main, footer { width: min(1040px, 100% - 32px); margin-inline: auto; }
+body { display: flex; flex-direction: column; min-height: 100vh; }
+main { flex: 1; }
+/* Menú flotante y pequeño, centrado */
 .barra {
-  position: sticky; top: 0; z-index: 1;
-  display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px;
-  padding-block: 14px;
-  background: var(--fondo);
-  border-bottom: 1px solid var(--borde);
+  position: sticky; top: 10px; z-index: 2;
+  display: flex; align-items: center; gap: 6px;
+  width: max-content; max-width: calc(100% - 16px); margin: 10px auto 0; padding: 5px 6px;
+  font-size: 14px; border: 1px solid var(--borde); border-radius: 999px;
+  background: color-mix(in srgb, var(--tarjeta) 88%, transparent); backdrop-filter: blur(10px);
+  box-shadow: 0 8px 28px rgb(0 0 0 / 0.18);
 }
 .barra a { text-decoration: none; }
-.marca { font-weight: 700; }
+.marca { padding: 0 10px; font-weight: 800; color: var(--acento); }
+.tema { position: relative; padding-left: 6px; border-left: 1px solid var(--borde); line-height: 0; }
+.tema > button { padding: 6px; border: 0; border-radius: 99px; background: none; color: var(--tenue); cursor: pointer; }
+.tema > button:hover { color: var(--acento); }
+.tema svg { width: 18px; height: 18px; }
+.tema ul { position: absolute; right: 0; top: calc(100% + 12px); min-width: 130px; margin: 0; padding: 6px; list-style: none; line-height: 1.6; border: 1px solid var(--borde); border-radius: 12px; background: var(--tarjeta); box-shadow: 0 8px 28px rgb(0 0 0 / 0.25); }
+.tema li button { width: 100%; padding: 6px 10px; border: 0; border-radius: 8px; background: none; color: var(--texto); font: inherit; text-align: left; cursor: pointer; }
+.tema li button:hover, .tema li button[aria-pressed="true"] { background: var(--borde); }
+:root[data-tema="light"] { color-scheme: light; }
+:root[data-tema="dark"] { color-scheme: dark; }
+@media (max-width: 480px) { .barra nav { flex-wrap: nowrap; gap: 0; } .barra nav a { padding: 4px 7px; } .barra { font-size: 13px; gap: 2px; } .barra nav ~ .tema { padding-left: 2px; } .barra:has(a[href="#contacto"]) .marca { display: none; } }
 nav { display: flex; gap: 16px; color: var(--tenue); }
+.barra nav { gap: 2px; }
 section { padding-block: 40px; }
 .portada { padding-block: 72px 48px; }
 .lugar, .tipo { margin: 0; color: var(--acento); font-size: 13px; font-weight: 600; text-transform: uppercase; }
@@ -51,13 +66,10 @@ h3 { margin: 4px 0 8px; font-size: 19px; }
 .etiquetas li { padding: 2px 10px; border: 1px solid var(--borde); border-radius: 999px; font-size: 13px; }
 .contacto { text-align: center; }
 .contacto .acciones { justify-content: center; }
-footer { padding-block: 24px 88px; border-top: 1px solid var(--borde); color: var(--tenue); font-size: 14px; }
-.flotante {
-  position: fixed; right: 16px; bottom: 16px;
-  padding: 12px 18px; border-radius: 999px;
-  background: #128c4a; color: #fff; font-weight: 700; text-decoration: none;
-  box-shadow: 0 6px 20px rgb(0 0 0 / 0.3);
-}
+footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; margin-top: 24px; padding-block: 20px; border-top: 1px solid var(--borde); color: var(--tenue); font-size: 14px; }
+footer .enlaces { display: flex; gap: 16px; }
+footer a { text-decoration: none; }
+footer a:hover { color: var(--acento); }
 .ver { display: inline-block; margin-top: 14px; color: var(--acento); font-weight: 700; text-decoration: none; }
 .proyecto { padding-bottom: 8px; }
 .otros nav { flex-wrap: wrap; }

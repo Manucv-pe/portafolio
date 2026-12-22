@@ -8,12 +8,11 @@
 .pastillas a { display: inline-flex; align-items: center; gap: 8px; padding: 10px 16px; border: 1px solid var(--borde); border-radius: 999px; background: var(--tarjeta); font-weight: 600; font-size: 15px; text-decoration: none; transition: translate .2s, border-color .2s, color .2s; }
 .pastillas a:hover { translate: 0 -3px; border-color: var(--acento); color: var(--acento); }
 .contacto .pastillas { justify-content: center; }
-.flotante { display: grid; place-items: center; width: 56px; height: 56px; padding: 0; font-size: 26px; }
 
 /* Portada */
 .saludo { display: flex; align-items: center; gap: 14px; margin-bottom: 8px; }
 .avatar { display: grid; place-items: center; width: 72px; height: 72px; border-radius: 50%; border: 3px solid transparent; background: linear-gradient(var(--tarjeta), var(--tarjeta)) padding-box, linear-gradient(135deg, #2dd4bf, #6366f1) border-box; font-weight: 800; font-size: 22px; }
-.estado { display: inline-flex; align-items: center; gap: 8px; padding: 5px 12px; border: 1px solid var(--borde); border-radius: 999px; font-size: 13px; }
+.estado { text-decoration: none; transition: border-color .2s; display: inline-flex; align-items: center; gap: 8px; padding: 5px 12px; border: 1px solid var(--borde); border-radius: 999px; font-size: 13px; }
 .estado::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: #22c55e; animation: pulso 2s ease-in-out infinite; }
 .degradado { background: linear-gradient(90deg, #14b8a6, #6366f1); -webkit-background-clip: text; background-clip: text; color: transparent; }
 .lema { max-width: 30ch; margin: 0; font-size: clamp(20px, 3vw, 26px); font-weight: 600; line-height: 1.35; }
@@ -33,10 +32,20 @@
 /* Experiencia */
 .linea { position: relative; margin: 0; padding: 0 0 0 30px; list-style: none; }
 .linea::before { content: ""; position: absolute; left: 7px; top: 8px; bottom: 8px; width: 2px; background: linear-gradient(#14b8a6, #6366f1); }
-.linea > li { position: relative; margin-bottom: 20px; }
-.linea > li::before { content: ""; position: absolute; left: -30px; top: 24px; width: 16px; height: 16px; border-radius: 50%; background: var(--fondo); border: 4px solid var(--acento); }
-.linea .cuando { margin: 0; color: var(--acento); font-size: 13px; font-weight: 700; }
-.linea h3 span { color: var(--tenue); font-weight: 400; }
+.linea > li { position: relative; display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); gap: 8px 32px; margin-bottom: 36px; }
+.linea > li::before { content: ""; position: absolute; left: -30px; top: 6px; width: 16px; height: 16px; border-radius: 50%; background: var(--fondo); border: 4px solid var(--acento); }
+.linea h3 { margin: 0; color: var(--acento); }
+.linea p { margin: 0; }
+.linea .lugar-trabajo { font-weight: 700; }
+.linea .cuando { color: var(--tenue); font-size: 13px; }
+.linea .puntos { margin: 0; }
+@media (max-width: 640px) { .linea > li { grid-template-columns: minmax(0, 1fr); } }
+.bajada strong { color: var(--acento); }
+.estado:hover { border-color: #22c55e; }
+
+/* Al subir con el puntero, el borde de abajo se escapaba y la tarjeta temblaba: esto lo cubre. */
+.tarjeta, .tecnologias li, .pastillas a, .boton { position: relative; }
+.tarjeta:hover::after, .tecnologias li:hover::after, .pastillas a:hover::after, .boton:hover::after { content: ""; position: absolute; left: 0; right: 0; top: 100%; height: 8px; }
 
 /* Detalle de proyecto */
 .vitrina.grande { min-height: 340px; }
@@ -61,3 +70,14 @@
 input[type="range"] { width: 100%; accent-color: var(--acento); }
 @media (max-width: 560px) { .embudo { grid-template-columns: minmax(0, 1fr); } .embudo > div { min-height: 0; } }
 @media (max-width: 480px) { .movil3d { width: 180px; } .arte.tres-d { height: 420px; } .avatar { width: 60px; height: 60px; font-size: 18px; } }
+
+/* Sobre mí: texto y carrusel de fotos */
+#sobre-mi { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: 40px; align-items: center; }
+.carrusel .fotos { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; border-radius: 18px; }
+.carrusel figure { position: relative; flex: 0 0 100%; margin: 0; scroll-snap-align: start; line-height: 0; }
+.carrusel img { width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; }
+.carrusel figcaption { position: absolute; left: 0; right: 0; bottom: 0; padding: 28px 14px 12px; background: linear-gradient(transparent, #000b); color: #fff; font-size: 14px; line-height: 1.4; }
+.carrusel .puntos-foto { display: flex; justify-content: center; gap: 8px; margin-top: 12px; }
+.carrusel .puntos-foto button { width: 10px; height: 10px; padding: 0; border: 0; border-radius: 99px; background: var(--borde); cursor: pointer; transition: width .2s, background .2s; }
+.carrusel .puntos-foto button[aria-current="true"] { width: 26px; background: var(--acento); }
+@media (max-width: 760px) { #sobre-mi { grid-template-columns: minmax(0, 1fr); gap: 20px; } }

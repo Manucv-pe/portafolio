@@ -54,7 +54,6 @@ body { overflow-x: clip; }
 .animar .visto .puntos li:nth-child(4) { animation-delay: .36s; }
 .servicio > span { display: inline-block; font-size: 40px; transition: transform .3s; }
 .servicio:hover > span { transform: scale(1.2) rotate(-8deg); }
-.flotante { animation: latido 2.5s ease-in-out infinite; }
 /* Ilustraciones: no son pantallas de ningún proyecto */
 .dibujo { position: relative; width: min(320px, 100%); }
 .tablero { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
@@ -94,13 +93,11 @@ body { overflow-x: clip; }
 @keyframes girar { from { opacity: 0; translate: 0 16px; } }
 @keyframes correr { to { translate: calc(-50% - 6px) 0; } }
 @keyframes entrar-lado { from { opacity: 0; translate: -18px 0; } }
-@keyframes latido { 50% { scale: 1.07; } }
 @keyframes ficha { 50% { translate: 0 6px; opacity: .65; } }
 @keyframes crecer { to { height: 100%; } }
 @keyframes colgar { from { rotate: -5deg; } to { rotate: 5deg; } }
 @keyframes armar { 0%, 100% { opacity: .35; translate: 0 8px; } 30%, 80% { opacity: 1; translate: 0 0; } }
 .luces { overflow: hidden; }
-@media (max-width: 480px) { .barra nav { gap: 0; font-size: 13px; } .barra nav a { padding: 4px 8px; } }
 @media (max-width: 480px) { .arte .fono { width: 170px; } .arte .dos { right: 12px; } .arte .uno { left: 8px; } }
 /* Las luces llegan a los bordes y se desvanecen, sin formar un recuadro. */
 .luces { left: calc(50% - 50vw + 8px); right: calc(50% - 50vw + 8px); mask-image: radial-gradient(ellipse 60% 60% at center, #000 40%, transparent 100%); }

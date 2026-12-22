@@ -1,5 +1,4 @@
 /* Menú, portada, tecnologías y animaciones */
-.barra { background: color-mix(in srgb, var(--fondo) 80%, transparent); backdrop-filter: blur(10px); }
 nav { flex-wrap: wrap; gap: 6px; }
 nav a { padding: 4px 12px; border-radius: 99px; transition: background .2s, color .2s; }
 nav a:hover, nav a.activo { background: var(--acento); color: var(--sobre-acento); }
@@ -34,5 +33,3 @@ nav a:hover, nav a.activo { background: var(--acento); color: var(--sobre-acento
 @keyframes flotar { 50% { transform: translateY(-12px); } }
 @keyframes pulso { 50% { opacity: .5; } }
 @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } html { scroll-behavior: auto; } }
-/* El menú ocupa todo el ancho: antes se veía el contenido pasar por los costados. */
-.barra { width: 100%; padding-inline: max(16px, (100% - 1040px) / 2); background: color-mix(in srgb, var(--fondo) 94%, transparent); }

@@ -1,13 +1,13 @@
 // Aparición al bajar, barra de avance y sección activa del menú.
 (() => {
   const avance = document.body.appendChild(Object.assign(document.createElement('div'), { className: 'avance' }));
-  const enlaces = [...document.querySelectorAll('nav a')];
+  const enlaces = [...document.querySelectorAll('.barra nav a')];
   const alBajar = () => {
     const total = document.documentElement.scrollHeight - innerHeight;
     avance.style.transform = `scaleX(${total > 0 ? scrollY / total : 0})`;
     let actual = null;
     for (const a of enlaces) {
-      const seccion = document.querySelector(a.hash);
+      const seccion = a.hash && document.querySelector(a.hash);
       if (seccion && seccion.getBoundingClientRect().top < innerHeight / 2) actual = a;
     }
     enlaces.forEach((a) => a.classList.toggle('activo', a === actual));
